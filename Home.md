@@ -5,6 +5,7 @@ Ja-micro uses semantic versioning. Therefore, you should be safe to include ja-m
 
 ### Releasing new versions
 (For official maintainers only)
+* Do a complete build, including SIT `./gradlew clean build test-service:sIT`
 * Bump gradle.properties as appropriate (following semantic versioning concept)
 * Ensure all files are committed
 * Tag the build like this: `git tag -a -m "3.0.16" 3.0.16`
