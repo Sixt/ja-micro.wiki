@@ -9,5 +9,5 @@ Ja-micro uses semantic versioning. Therefore, you should be safe to include ja-m
 * Ensure all files are committed
 * Tag the build like this: `git tag -a -m "3.0.16" 3.0.16`
 * Push the commit and tags together: `git push --follow-tags`
-* Watch the travis-ci build page[https://travis-ci.org/Sixt/ja-micro](https://travis-ci.org/Sixt/ja-micro)
+* Watch the travis-ci build page [https://travis-ci.org/Sixt/ja-micro](https://travis-ci.org/Sixt/ja-micro)
 
