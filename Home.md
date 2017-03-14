@@ -6,6 +6,9 @@ Ja-micro uses semantic versioning. Therefore, you should be safe to include ja-m
 ## Screencasts
 [![Introduction video](https://img.youtube.com/vi/evyAX7vLF9Q/0.jpg)](https://www.youtube.com/watch?v=evyAX7vLF9Q)
 
+### Mac support
+The framework itself can be built on a Mac. Service integration tests do not work very well, because the Mac support from Docker is not good enough.  It is not recommended to depend on a Mac if you intend to run service integration tests and have consistent results.
+
 ### Releasing new versions
 (For official maintainers only)
 * Do a complete build, including SIT `./gradlew clean build test-service:sIT`
