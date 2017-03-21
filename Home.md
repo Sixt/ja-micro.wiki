@@ -4,10 +4,10 @@ Ja-micro is available on bintray so that you can simply pull it in as a dependen
 Ja-micro uses semantic versioning. Therefore, you should be safe to include ja-micro as a dynamic dependency if you are using gradle. For example, add this to your build.gradle dependencies closure: `compile 'com.sixt.service:ja-micro:3.0.+'` This will pull in the latest patch version automatically.
 
 ## Screencasts
-[![Introduction video](https://img.youtube.com/vi/evyAX7vLF9Q/0.jpg)](https://www.youtube.com/watch?v=evyAX7vLF9Q)
+[![Introduction video](https://img.youtube.com/vi/evyAX7vLF9Q/0.jpg)](https://www.youtube.com/watch?v=evyAX7vLF9Q)  
 Introduction video
 
-[![ServiceProperties, the service registry & micro dashboard](https://img.youtube.com/vi/mbc1yiKo3kg/0.jpg)](https://www.youtube.com/watch?v=mbc1yiKo3kg)
+[![ServiceProperties, the service registry & micro dashboard](https://img.youtube.com/vi/mbc1yiKo3kg/0.jpg)](https://www.youtube.com/watch?v=mbc1yiKo3kg)  
 ServiceProperties, the service registry & micro dashboard
 
 ### Mac support
