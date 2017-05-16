@@ -18,7 +18,7 @@ The framework itself can be built on a Mac. Service integration tests do not wor
 * Do a complete build, including SIT `./gradlew clean build test-service:sIT`
 * Bump gradle.properties as appropriate (following semantic versioning concept)
 * Ensure all files are committed
-* Tag the build like this: `git tag -a -m "3.0.16" 3.0.16`
-* Push the commit and tags together: `git push --follow-tags`
+* Tag the build like this: `git tag -a -m "3.0.16" 3.0.16 origin`
+* Push the commit and tags together: `git push --follow-tags`  (this push has to have other changes besides just the tag, or the travis build won't trigger)
 * Watch the travis-ci build page [https://travis-ci.org/Sixt/ja-micro](https://travis-ci.org/Sixt/ja-micro)
 
